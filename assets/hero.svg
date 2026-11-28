@@ -20,8 +20,7 @@
   <style>
     .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .a { opacity: 0; animation: in 1s ease-out forwards; }
-    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+    .a { }
   </style>
 
   <rect width="1200" height="320" rx="12" fill="#0d1117"/>
