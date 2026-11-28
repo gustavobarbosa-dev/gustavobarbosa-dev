@@ -40,15 +40,15 @@ Languages and frameworks are implementation details. I pick the tool that fits t
 
 | Area | Technologies | Level |
 | :--- | :--- | :---: |
-| Systems & Architecture | Distributed systems, microservices, DDD, clean architecture, event sourcing, CQRS | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Backend | Node.js, NestJS, Go, Rust, Java / Spring, .NET, Python / FastAPI, gRPC, GraphQL | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Frontend | React, Next.js, Vue, Angular, Svelte, TypeScript, Tailwind, Three.js | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Mobile | Flutter, Kotlin, Swift, React Native | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Machine Learning | PyTorch, TensorFlow, scikit-learn, LLMs, RAG, agents | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Data | PostgreSQL, MongoDB, Redis, ETL pipelines, analytics | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Cloud & DevOps | AWS, GCP, Azure, Docker, Kubernetes, Terraform, CI/CD, observability | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Low-level | C, C++, Rust, concurrency, memory management, algorithms | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
-| Games | Unity, Unreal, Godot, game logic, simulation | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Systems & Architecture | Distributed systems, microservices, DDD, clean architecture, event sourcing, CQRS | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Backend | Node.js, NestJS, Go, Rust, Java / Spring, .NET, Python / FastAPI, gRPC, GraphQL | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Frontend | React, Next.js, Vue, Angular, Svelte, TypeScript, Tailwind, Three.js | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Mobile | Flutter, Kotlin, Swift, React Native | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Machine Learning | PyTorch, TensorFlow, scikit-learn, LLMs, RAG, agents | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Data | PostgreSQL, MongoDB, Redis, ETL pipelines, analytics | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Cloud & DevOps | AWS, GCP, Azure, Docker, Kubernetes, Terraform, CI/CD, observability | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Low-level | C, C++, Rust, concurrency, memory management, algorithms | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
+| Games | Unity, Unreal, Godot, game logic, simulation | <img src="https://img.shields.io/badge/MASTER-8957e5?style=for-the-badge"/> |
 
 ## Stack
 
@@ -102,12 +102,12 @@ flowchart LR
 
 <!-- PROJECTS:START -->
 <div align="center">
-<a href="https://github.com/gustavobarbosa-dev/aedii-rotas-predio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=aedii-rotas-predio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
-<a href="https://github.com/gustavobarbosa-dev/PrimeVideo-API"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=PrimeVideo-API&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
-<a href="https://github.com/gustavobarbosa-dev/SpaceInvaders"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=SpaceInvaders&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
-<a href="https://github.com/gustavobarbosa-dev/sistema-biblioteca"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=sistema-biblioteca&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
-<a href="https://github.com/gustavobarbosa-dev/State-and-Observer-patterns"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=State-and-Observer-patterns&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
-<a href="https://github.com/gustavobarbosa-dev/StudentsPerformanceFactors"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=StudentsPerformanceFactors&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/aedii-rotas-predio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=aedii-rotas-predio&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/PrimeVideo-API"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=PrimeVideo-API&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/SpaceInvaders"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=SpaceInvaders&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/sistema-biblioteca"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=sistema-biblioteca&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/State-and-Observer-patterns"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=State-and-Observer-patterns&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/StudentsPerformanceFactors"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=StudentsPerformanceFactors&description_lines_count=2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
 </div>
 <!-- PROJECTS:END -->
 
