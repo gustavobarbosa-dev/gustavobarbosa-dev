@@ -1,7 +1,7 @@
 <svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
   <style>
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 15px; }
-    .l { animation: show .35s ease-out backwards; }
+    .l { }
     .k { fill: #58a6ff; font-weight: 700; }
     .v { fill: #e6edf3; }
     .d { fill: #6e7681; }
