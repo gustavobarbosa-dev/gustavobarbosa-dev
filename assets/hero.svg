@@ -96,11 +96,11 @@
     <text x="66" y="185" class="sans" font-size="72" font-weight="800" fill="url(#title)" letter-spacing="-1.5">Gustavo Barbosa</text>
   </g>
   <g class="f3">
-    <text x="70" y="235" class="sans" font-size="28" font-weight="600" fill="url(#accent)">Polyglot Software Engineer · Systems Architect</text>
+    <text x="70" y="235" class="sans" font-size="28" font-weight="600" fill="url(#accent)">Software Engineer · Systems Architect</text>
   </g>
   <g class="f4">
     <rect x="70" y="262" width="96" height="4" rx="2" fill="url(#accent)"/>
-    <text x="70" y="305" class="mono" font-size="17" fill="#8b949e">Every language. Every stack. Engineered from first principles.</text>
+    <text x="70" y="305" class="mono" font-size="17" fill="#8b949e">systems · backend · cloud · machine learning · frontend</text>
   </g>
   <g class="f5 mono" font-size="14">
     <g transform="translate(70,330)">

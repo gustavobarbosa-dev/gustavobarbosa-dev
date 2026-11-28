@@ -31,14 +31,14 @@
     <rect x="28" y="120" width="190" height="2" fill="url(#bar)" class="l" style="animation-delay:1.0s"/>
 
     <text x="28" y="150" class="l" style="animation-delay:1.2s"><tspan class="k">Name</tspan><tspan x="140" class="v">Gustavo Dutra Luiz Barbosa</tspan></text>
-    <text x="28" y="176" class="l" style="animation-delay:1.4s"><tspan class="k">Role</tspan><tspan x="140" class="v">Polyglot Software Engineer &amp; Systems Architect</tspan></text>
+    <text x="28" y="176" class="l" style="animation-delay:1.4s"><tspan class="k">Role</tspan><tspan x="140" class="v">Software Engineer, Systems Architect</tspan></text>
     <text x="28" y="202" class="l" style="animation-delay:1.6s"><tspan class="k">Location</tspan><tspan x="140" class="v">Rio Grande do Sul, Brazil</tspan></text>
-    <text x="28" y="228" class="l" style="animation-delay:1.8s"><tspan class="k">Languages</tspan><tspan x="140" class="v">Python · TypeScript · Rust · Go · C++ · Java · Kotlin · C# · ∞</tspan></text>
+    <text x="28" y="228" class="l" style="animation-delay:1.8s"><tspan class="k">Languages</tspan><tspan x="140" class="v">Python · TypeScript · Rust · Go · C++ · Java · Kotlin · C#</tspan></text>
     <text x="28" y="254" class="l" style="animation-delay:2.0s"><tspan class="k">Stacks</tspan><tspan x="140" class="v">Frontend · Backend · Mobile · Cloud · DevOps · AI/ML · Data · Games</tspan></text>
     <text x="28" y="280" class="l" style="animation-delay:2.2s"><tspan class="k">Paradigms</tspan><tspan x="140" class="v">OOP · Functional · Reactive · Event-Driven · Concurrent</tspan></text>
     <text x="28" y="306" class="l" style="animation-delay:2.4s"><tspan class="k">Arch</tspan><tspan x="140" class="v">Distributed Systems · Microservices · DDD · Clean Architecture</tspan></text>
-    <text x="28" y="332" class="l" style="animation-delay:2.6s"><tspan class="k">Principle</tspan><tspan x="140" class="v">Complexity in. Clarity out.</tspan></text>
-    <text x="28" y="358" class="l" style="animation-delay:2.8s"><tspan class="k">Status</tspan><tspan x="140" class="g">● online</tspan><tspan class="v"> — engineering what comes next</tspan></text>
+    <text x="28" y="332" class="l" style="animation-delay:2.6s"><tspan class="k">Principle</tspan><tspan x="140" class="v">measure first, then optimize</tspan></text>
+    <text x="28" y="358" class="l" style="animation-delay:2.8s"><tspan class="k">Status</tspan><tspan x="140" class="g">● online</tspan></text>
 
     <g class="l" style="animation-delay:3.1s">
       <rect x="28"  y="378" width="34" height="18" fill="#484f58"/>

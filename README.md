@@ -1,125 +1,93 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Gustavo Barbosa — Polyglot Software Engineer & Systems Architect" width="100%" />
+<img src="assets/hero.svg" alt="Gustavo Barbosa, Software Engineer" width="100%" />
 
 <br/>
 
-<a href="https://github.com/gustavobarbosa-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Mastery+across+every+language+and+every+stack;From+bare+metal+to+distributed+cloud+systems;Designing+AI-native+architectures+that+scale;Complexity+in.+Clarity+out." alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=8B949E&center=true&vCenter=true&width=700&lines=systems+programming;distributed+backends;cloud+infrastructure;machine+learning;frontend+engineering" alt="" />
 
 <br/>
 
-<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/Email-gustavobarbosa.net%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22"/></a>
-<img src="https://img.shields.io/badge/Based_in-Rio_Grande_do_Sul%2C_Brazil-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3fb950&labelColor=161b22"/>
-<img src="https://komarev.com/ghpvc/?username=gustavobarbosa-dev&style=for-the-badge&color=8957e5&label=PROFILE+VIEWS"/>
+<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/email-gustavobarbosa.net%40gmail.com-0d1117?style=flat-square&labelColor=161b22"/></a>
+<img src="https://img.shields.io/badge/location-Rio_Grande_do_Sul%2C_Brazil-0d1117?style=flat-square&labelColor=161b22"/>
+<img src="https://komarev.com/ghpvc/?username=gustavobarbosa-dev&style=flat-square&color=0d1117&label=views"/>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="neofetch --profile" width="88%" />
+  <img src="assets/terminal.svg" alt="profile" width="88%" />
 </div>
 
----
+<br/>
 
-## 🧠 About
+## About
 
-I am a **full-spectrum software engineer** operating across the entire computing landscape — from low-level systems and algorithms to distributed cloud platforms, artificial intelligence and high-performance interfaces.
+Software engineer working across the whole stack: systems programming and algorithms, distributed backends, cloud infrastructure, machine learning and frontend.
 
-I don't specialize in a language. **I specialize in solving problems.** For every challenge I choose the language, paradigm and architecture that is mathematically and operationally optimal — then I build the simplest system capable of solving it with precision, performance and elegance.
+Languages and frameworks are implementation details. I pick the tool that fits the problem, keep the design small, and measure before optimizing.
 
----
+## Principles
 
-## ⚛️ Engineering Principles
+- Understand the problem before writing code.
+- Small designs, explicit boundaries, predictable infrastructure.
+- Measure first, then optimize.
+- Code is read far more often than it is written.
+- Every abstraction has to pay for itself.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Expertise
 
-#### 🔬 First Principles
-Every problem is reduced to its fundamental truths before a single line of code is written. Solutions are derived, not copied.
-
-#### 🧩 Simplicity at Scale
-Complexity is absorbed by the architecture, never pushed onto the people who use and maintain it.
-
-</td>
-<td width="50%" valign="top">
-
-#### ⚡ Performance by Design
-Algorithms, data structures and system boundaries are chosen for efficiency from day one — not patched in later.
-
-#### 🌐 Language-Agnostic Thinking
-Languages are tools. Concepts are permanent. Mastering the concepts means mastering every language.
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏛️ Mastery Matrix
-
-| Domain | Core Technologies | Level |
+| Area | Technologies | Level |
 | :--- | :--- | :---: |
-| **Systems & Architecture** | Distributed Systems · Microservices · DDD · Clean Architecture · Event Sourcing · CQRS | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Backend Engineering** | Node.js · NestJS · Go · Rust · Java/Spring · .NET · Python/FastAPI · gRPC · GraphQL | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Frontend Engineering** | React · Next.js · Vue · Angular · Svelte · TypeScript · Tailwind · Three.js | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Mobile** | Flutter · Kotlin · Swift · React Native | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **AI & Machine Learning** | PyTorch · TensorFlow · scikit-learn · LLMs · RAG · AI Agents | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Data Engineering** | PostgreSQL · MongoDB · Redis · ETL Pipelines · Analytics · Visualization | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Low-Level & Performance** | C · C++ · Rust · Concurrency · Memory Management · Algorithms | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
-| **Game Development** | Unity · Unreal · Godot · Game Logic · Simulation Systems | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| Systems & Architecture | Distributed systems, microservices, DDD, clean architecture, event sourcing, CQRS | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Backend | Node.js, NestJS, Go, Rust, Java / Spring, .NET, Python / FastAPI, gRPC, GraphQL | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Frontend | React, Next.js, Vue, Angular, Svelte, TypeScript, Tailwind, Three.js | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Mobile | Flutter, Kotlin, Swift, React Native | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Machine Learning | PyTorch, TensorFlow, scikit-learn, LLMs, RAG, agents | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Data | PostgreSQL, MongoDB, Redis, ETL pipelines, analytics | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Cloud & DevOps | AWS, GCP, Azure, Docker, Kubernetes, Terraform, CI/CD, observability | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Low-level | C, C++, Rust, concurrency, memory management, algorithms | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
+| Games | Unity, Unreal, Godot, game logic, simulation | <img src="https://img.shields.io/badge/master-0d1117?style=flat-square&labelColor=161b22"/> |
 
----
-
-## 🌌 Technology Universe
+## Stack
 
 <div align="center">
 
-<h4>Languages</h4>
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,go,rust,c,cpp,cs,php,ruby,swift,dart,lua,elixir,scala,haskell&perline=9" />
-
-<h4>Frontend</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,svelte,html,css,sass,tailwind,redux,vite,webpack,threejs&perline=7" />
-
-<h4>Backend</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,dotnet,laravel,rails,graphql,bun,deno&perline=7" />
-
-<h4>Mobile & Games</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple,unity,unreal,godot&perline=6" />
-
-<h4>Data & AI</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,prisma,supabase,firebase,tensorflow,pytorch,sklearn,anaconda&perline=6" />
-
-<h4>Cloud & DevOps</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,nginx,linux,bash,githubactions,vercel,netlify&perline=6" />
-
-<h4>Tooling</h4>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,neovim,figma,postman,notion&perline=7" />
 
 </div>
 
----
+## System Design
 
-## 🧬 How I Architect Systems
+Reference layout I start from for most production systems.
 
 ```mermaid
 flowchart LR
-    U([Clients<br/>Web · Mobile · Games]) --> E[Edge / CDN]
+    U([Clients<br/>web / mobile / games]) --> E[Edge / CDN]
     E --> G{API Gateway}
-    G --> A[Auth Service]
+    G --> A[Auth]
     G --> S[Domain Services]
-    G --> R[Realtime Engine]
+    G --> R[Realtime]
     S --> Q[(Event Bus)]
     Q --> W[Workers]
-    Q --> AI[AI / ML Inference]
+    Q --> AI[ML Inference]
     S --> DB[(PostgreSQL)]
-    S --> C[(Redis Cache)]
+    S --> C[(Redis)]
     W --> DL[(Data Lake)]
-    DL --> AN[Analytics & Insights]
+    DL --> AN[Analytics]
     AI --> S
 
     classDef core fill:#161b22,stroke:#58a6ff,color:#e6edf3
@@ -130,9 +98,7 @@ flowchart LR
     class AI ai
 ```
 
----
-
-## 🚀 Featured Projects
+## Projects
 
 <!-- PROJECTS:START -->
 <div align="center">
@@ -145,23 +111,18 @@ flowchart LR
 </div>
 <!-- PROJECTS:END -->
 
----
-
-## 📊 GitHub Metrics
+## Metrics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gustavobarbosa-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavobarbosa-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gustavobarbosa-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=58a6ff&text_color=8b949e&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavobarbosa-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
 
-<img src="https://streak-stats.demolab.com?user=gustavobarbosa-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=a371f7&fire=58a6ff&currStreakLabel=58a6ff" />
-
+<img src="https://streak-stats.demolab.com?user=gustavobarbosa-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3" />
 
 </div>
 
----
-
-## 🔭 Activity
+## Activity
 
 <div align="center">
   <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution graph" width="800" />
@@ -175,21 +136,9 @@ flowchart LR
   </picture>
 </div>
 
----
+## Contact
 
-## 🤝 Let's Build Something Extraordinary
+<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/email-gustavobarbosa.net%40gmail.com-0d1117?style=flat-square&labelColor=161b22"/></a>
+<a href="https://github.com/gustavobarbosa-dev?tab=repositories"><img src="https://img.shields.io/badge/github-repositories-0d1117?style=flat-square&labelColor=161b22"/></a>
 
-<div align="center">
-
-If you have a problem others consider too complex, too large or impossible — **that is exactly where I do my best work.**
-
-<br/>
-
-<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/gustavobarbosa-dev?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_work-8957e5?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" width="100%"/>
