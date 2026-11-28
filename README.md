@@ -1,76 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=230&section=header&text=Gustavo%20Barbosa&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Polyglot%20Software%20Engineer%20%E2%80%A2%20Systems%20Architect&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="assets/hero.svg" alt="Gustavo Barbosa — Polyglot Software Engineer & Systems Architect" width="100%" />
+
+<br/>
 
 <a href="https://github.com/gustavobarbosa-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Mastery+across+every+language+and+every+stack;Frontend+%E2%80%A2+Backend+%E2%80%A2+Mobile+%E2%80%A2+Cloud+%E2%80%A2+AI+%E2%80%A2+Data;Designing+systems+that+scale+without+limits;Engineering+at+the+level+of+first+principles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Mastery+across+every+language+and+every+stack;From+bare+metal+to+distributed+cloud+systems;Designing+AI-native+architectures+that+scale;Complexity+in.+Clarity+out." alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/Email-gustavobarbosa.net%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Location-Rio_Grande_do_Sul%2C_Brazil-009C3B?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/Email-gustavobarbosa.net%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22"/></a>
+<img src="https://img.shields.io/badge/Based_in-Rio_Grande_do_Sul%2C_Brazil-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3fb950&labelColor=161b22"/>
 <img src="https://komarev.com/ghpvc/?username=gustavobarbosa-dev&style=for-the-badge&color=8957e5&label=PROFILE+VIEWS"/>
 
 </div>
 
----
+<br/>
 
-## 🧠 About Me
-
-I am a **full-spectrum software engineer** with command over the entire computing landscape — from low-level systems and compilers to distributed cloud architectures, artificial intelligence and high-performance user interfaces.
-
-I don't specialize in a language. **I specialize in solving problems** — and I choose whichever language, paradigm or stack is optimal for each one. My approach is grounded in first principles: understand the problem at its most fundamental level, then build the simplest system capable of solving it with precision, performance and elegance.
-
-```typescript
-const gustavo = {
-  name:       "Gustavo Dutra Luiz Barbosa",
-  role:       "Polyglot Software Engineer & Systems Architect",
-  location:   "Rio Grande do Sul, Brazil",
-  languages:  "all of them",
-  stacks:     ["frontend", "backend", "mobile", "cloud", "devops", "ai/ml", "data", "games", "embedded"],
-  paradigms:  ["object-oriented", "functional", "reactive", "event-driven", "concurrent", "low-level"],
-  principle:  "turn complex logic into systems that are simple to reason about",
-  mindset:    "first principles, zero compromises",
-};
-```
+<div align="center">
+  <img src="assets/terminal.svg" alt="neofetch --profile" width="88%" />
+</div>
 
 ---
 
-## ⚛️ Core Expertise
+## 🧠 About
+
+I am a **full-spectrum software engineer** operating across the entire computing landscape — from low-level systems and algorithms to distributed cloud platforms, artificial intelligence and high-performance interfaces.
+
+I don't specialize in a language. **I specialize in solving problems.** For every challenge I choose the language, paradigm and architecture that is mathematically and operationally optimal — then I build the simplest system capable of solving it with precision, performance and elegance.
+
+---
+
+## ⚛️ Engineering Principles
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ Architecture & Backend
-- Distributed systems and microservices at scale
-- High-performance APIs (REST, GraphQL, gRPC, WebSockets)
-- Event-driven architecture, messaging and streaming
-- Domain-Driven Design, Clean Architecture, SOLID
-- Concurrency, parallelism and performance tuning
+#### 🔬 First Principles
+Every problem is reduced to its fundamental truths before a single line of code is written. Solutions are derived, not copied.
 
-### 🎨 Frontend & Mobile
-- Modern SPAs, SSR and SSG applications
-- Pixel-perfect, accessible and responsive interfaces
-- Native and cross-platform mobile development
-- 3D graphics and real-time rendering
+#### 🧩 Simplicity at Scale
+Complexity is absorbed by the architecture, never pushed onto the people who use and maintain it.
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 AI, Machine Learning & Data
-- Model design, training and production deployment
-- LLMs, RAG pipelines and intelligent agents
-- Data engineering, ETL and large-scale analytics
-- Statistical modeling and data visualization
+#### ⚡ Performance by Design
+Algorithms, data structures and system boundaries are chosen for efficiency from day one — not patched in later.
 
-### ☁️ Cloud, DevOps & Systems
-- Multi-cloud infrastructure (AWS, GCP, Azure)
-- Containers, orchestration and Infrastructure as Code
-- CI/CD automation and observability
-- Linux, networking and systems programming
-- Game engines and game logic
+#### 🌐 Language-Agnostic Thinking
+Languages are tools. Concepts are permanent. Mastering the concepts means mastering every language.
 
 </td>
 </tr>
@@ -78,35 +59,76 @@ const gustavo = {
 
 ---
 
+## 🏛️ Mastery Matrix
+
+| Domain | Core Technologies | Level |
+| :--- | :--- | :---: |
+| **Systems & Architecture** | Distributed Systems · Microservices · DDD · Clean Architecture · Event Sourcing · CQRS | `██████████` Master |
+| **Backend Engineering** | Node.js · NestJS · Go · Rust · Java/Spring · .NET · Python/FastAPI · gRPC · GraphQL | `██████████` Master |
+| **Frontend Engineering** | React · Next.js · Vue · Angular · Svelte · TypeScript · Tailwind · Three.js | `██████████` Master |
+| **Mobile** | Flutter · Kotlin · Swift · React Native | `██████████` Master |
+| **AI & Machine Learning** | PyTorch · TensorFlow · scikit-learn · LLMs · RAG · AI Agents | `██████████` Master |
+| **Data Engineering** | PostgreSQL · MongoDB · Redis · ETL Pipelines · Analytics · Visualization | `██████████` Master |
+| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability | `██████████` Master |
+| **Low-Level & Performance** | C · C++ · Rust · Concurrency · Memory Management · Algorithms | `██████████` Master |
+| **Game Development** | Unity · Unreal · Godot · Game Logic · Simulation Systems | `██████████` Master |
+
+---
+
 ## 🌌 Technology Universe
 
 <div align="center">
 
-### 💻 Languages
+<h4>Languages</h4>
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,go,rust,c,cpp,cs,php,ruby,swift,dart,lua,elixir,scala,haskell&perline=9" />
 
-### 🎨 Frontend
+<h4>Frontend</h4>
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,svelte,html,css,sass,tailwind,redux,vite,webpack,threejs&perline=7" />
 
-### ⚙️ Backend
+<h4>Backend</h4>
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,dotnet,laravel,rails,graphql,bun,deno&perline=7" />
 
-### 📱 Mobile & Games
+<h4>Mobile & Games</h4>
 <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple,unity,unreal,godot&perline=6" />
 
-### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,prisma,supabase,firebase&perline=8" />
+<h4>Data & AI</h4>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,prisma,supabase,firebase,tensorflow,pytorch,sklearn,anaconda&perline=6" />
 
-### 🤖 AI & Data
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,anaconda,r&perline=5" />
-
-### ☁️ Cloud & DevOps
+<h4>Cloud & DevOps</h4>
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,nginx,linux,bash,githubactions,vercel,netlify&perline=6" />
 
-### 🛠️ Tools
+<h4>Tooling</h4>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,neovim,figma,postman,notion&perline=7" />
 
 </div>
+
+---
+
+## 🧬 How I Architect Systems
+
+```mermaid
+flowchart LR
+    U([Clients<br/>Web · Mobile · Games]) --> E[Edge / CDN]
+    E --> G{API Gateway}
+    G --> A[Auth Service]
+    G --> S[Domain Services]
+    G --> R[Realtime Engine]
+    S --> Q[(Event Bus)]
+    Q --> W[Workers]
+    Q --> AI[AI / ML Inference]
+    S --> DB[(PostgreSQL)]
+    S --> C[(Redis Cache)]
+    W --> DL[(Data Lake)]
+    DL --> AN[Analytics & Insights]
+    AI --> S
+
+    classDef core fill:#161b22,stroke:#58a6ff,color:#e6edf3
+    classDef data fill:#161b22,stroke:#a371f7,color:#e6edf3
+    classDef ai fill:#161b22,stroke:#f778ba,color:#e6edf3
+    class U,E,G,A,S,R,W core
+    class Q,DB,C,DL,AN data
+    class AI ai
+```
 
 ---
 
@@ -122,18 +144,18 @@ _No public repositories to list yet._
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gustavobarbosa-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=8957e5&text_color=c9d1d9&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gustavobarbosa-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9&rank_icon=github" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavobarbosa-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
 
-<img src="https://streak-stats.demolab.com?user=gustavobarbosa-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=8957e5&fire=58a6ff&currStreakLabel=58a6ff" />
+<img src="https://streak-stats.demolab.com?user=gustavobarbosa-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=a371f7&fire=58a6ff&currStreakLabel=58a6ff" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gustavobarbosa-dev&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=gustavobarbosa-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
 
 </div>
 
 ---
 
-## 🧬 Activity
+## 🔭 Activity
 
 <div align="center">
   <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution graph" width="800" />
@@ -149,28 +171,13 @@ _No public repositories to list yet._
 
 ---
 
-## 🏆 Achievements
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gustavobarbosa-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
-</div>
-
----
-
-## 🔭 Currently
-
-- 🚀 Building and refining high-impact personal projects
-- 🧠 Researching advanced architectures, AI systems and distributed computing
-- 🎮 Engineering complex game logic and simulation systems
-- 📚 Continuously expanding the frontier of what I can build
-
----
-
 ## 🤝 Let's Build Something Extraordinary
 
 <div align="center">
 
 If you have a problem others consider too complex, too large or impossible — **that is exactly where I do my best work.**
+
+<br/>
 
 <a href="mailto:gustavobarbosa.net@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/gustavobarbosa-dev?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_work-8957e5?style=for-the-badge&logo=github&logoColor=white"/></a>
