@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Gustavo Barbosa, Software Engineer" width="100%" />
+<img src="assets/banner.svg" alt="Gustavo Barbosa, Software Engineer" width="100%" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="profile" width="88%" />
+  <img src="assets/profile-terminal.svg" alt="profile" width="88%" />
 </div>
 
 <br/>
