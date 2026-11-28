@@ -16,17 +16,17 @@ I treat languages and frameworks as implementation details. The work is in under
 
 ### Technical Scope
 
-| | |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, Go, Rust, C, C++, Java, Kotlin, C#, Swift, Dart, PHP, Ruby, Elixir, Scala, Haskell, Lua |
-| **Architecture** | Distributed systems, microservices, event-driven design, DDD, clean architecture, CQRS, event sourcing |
-| **Backend** | Node.js, NestJS, FastAPI, Django, Spring, .NET, Go services, gRPC, GraphQL, REST, WebSockets |
-| **Frontend** | React, Next.js, Vue, Angular, Svelte, Tailwind, Three.js |
-| **Mobile** | Flutter, Kotlin, Swift, React Native |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis, SQLite, ETL pipelines, analytics |
-| **Machine Learning** | PyTorch, TensorFlow, scikit-learn, LLM applications, RAG, agents |
-| **Infrastructure** | AWS, GCP, Azure, Docker, Kubernetes, Terraform, Nginx, Linux, CI/CD, observability |
-| **Games** | Unity, Unreal, Godot, game logic, simulation |
+<table>
+  <tr><td width="22%"><b>Languages</b></td><td>Python, TypeScript, JavaScript, Go, Rust, C, C++, Java, Kotlin, C#, Swift, Dart, PHP, Ruby, Elixir, Scala, Haskell, Lua</td></tr>
+  <tr><td width="22%"><b>Architecture</b></td><td>Distributed systems, microservices, event-driven design, DDD, clean architecture, CQRS, event sourcing</td></tr>
+  <tr><td width="22%"><b>Backend</b></td><td>Node.js, NestJS, FastAPI, Django, Spring, .NET, Go services, gRPC, GraphQL, REST, WebSockets</td></tr>
+  <tr><td width="22%"><b>Frontend</b></td><td>React, Next.js, Vue, Angular, Svelte, Tailwind, Three.js</td></tr>
+  <tr><td width="22%"><b>Mobile</b></td><td>Flutter, Kotlin, Swift, React Native</td></tr>
+  <tr><td width="22%"><b>Data</b></td><td>PostgreSQL, MySQL, MongoDB, Redis, SQLite, ETL pipelines, analytics</td></tr>
+  <tr><td width="22%"><b>Machine Learning</b></td><td>PyTorch, TensorFlow, scikit-learn, LLM applications, RAG, agents</td></tr>
+  <tr><td width="22%"><b>Infrastructure</b></td><td>AWS, GCP, Azure, Docker, Kubernetes, Terraform, Nginx, Linux, CI/CD, observability</td></tr>
+  <tr><td width="22%"><b>Games</b></td><td>Unity, Unreal, Godot, game logic, simulation</td></tr>
+</table>
 
 ### System Design
 
