@@ -63,15 +63,15 @@ Languages are tools. Concepts are permanent. Mastering the concepts means master
 
 | Domain | Core Technologies | Level |
 | :--- | :--- | :---: |
-| **Systems & Architecture** | Distributed Systems · Microservices · DDD · Clean Architecture · Event Sourcing · CQRS | `██████████` Master |
-| **Backend Engineering** | Node.js · NestJS · Go · Rust · Java/Spring · .NET · Python/FastAPI · gRPC · GraphQL | `██████████` Master |
-| **Frontend Engineering** | React · Next.js · Vue · Angular · Svelte · TypeScript · Tailwind · Three.js | `██████████` Master |
-| **Mobile** | Flutter · Kotlin · Swift · React Native | `██████████` Master |
-| **AI & Machine Learning** | PyTorch · TensorFlow · scikit-learn · LLMs · RAG · AI Agents | `██████████` Master |
-| **Data Engineering** | PostgreSQL · MongoDB · Redis · ETL Pipelines · Analytics · Visualization | `██████████` Master |
-| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability | `██████████` Master |
-| **Low-Level & Performance** | C · C++ · Rust · Concurrency · Memory Management · Algorithms | `██████████` Master |
-| **Game Development** | Unity · Unreal · Godot · Game Logic · Simulation Systems | `██████████` Master |
+| **Systems & Architecture** | Distributed Systems · Microservices · DDD · Clean Architecture · Event Sourcing · CQRS | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Backend Engineering** | Node.js · NestJS · Go · Rust · Java/Spring · .NET · Python/FastAPI · gRPC · GraphQL | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Frontend Engineering** | React · Next.js · Vue · Angular · Svelte · TypeScript · Tailwind · Three.js | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Mobile** | Flutter · Kotlin · Swift · React Native | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **AI & Machine Learning** | PyTorch · TensorFlow · scikit-learn · LLMs · RAG · AI Agents | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Data Engineering** | PostgreSQL · MongoDB · Redis · ETL Pipelines · Analytics · Visualization | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Kubernetes · Terraform · CI/CD · Observability | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Low-Level & Performance** | C · C++ · Rust · Concurrency · Memory Management · Algorithms | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
+| **Game Development** | Unity · Unreal · Godot · Game Logic · Simulation Systems | <img src="https://img.shields.io/badge/MASTER-a371f7?style=for-the-badge&labelColor=161b22"/> |
 
 ---
 
@@ -132,10 +132,17 @@ flowchart LR
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 <!-- PROJECTS:START -->
-_No public repositories to list yet._
+<div align="center">
+<a href="https://github.com/gustavobarbosa-dev/aedii-rotas-predio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=aedii-rotas-predio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/PrimeVideo-API"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=PrimeVideo-API&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/SpaceInvaders"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=SpaceInvaders&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/sistema-biblioteca"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=sistema-biblioteca&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/State-and-Observer-patterns"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=State-and-Observer-patterns&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+<a href="https://github.com/gustavobarbosa-dev/StudentsPerformanceFactors"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=gustavobarbosa-dev&repo=StudentsPerformanceFactors&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9" /></a>
+</div>
 <!-- PROJECTS:END -->
 
 ---
@@ -149,7 +156,6 @@ _No public repositories to list yet._
 
 <img src="https://streak-stats.demolab.com?user=gustavobarbosa-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=a371f7&fire=58a6ff&currStreakLabel=58a6ff" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=gustavobarbosa-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
 
 </div>
 
