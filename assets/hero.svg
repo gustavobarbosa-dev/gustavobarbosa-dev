@@ -1,72 +1,125 @@
-<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
   <defs>
-    <radialGradient id="glow" cx="78%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.16"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#05070d"/>
+      <stop offset="55%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#130b24"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c9d7ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#f778ba"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="nucleus" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#9ecbff"/>
       <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#58a6ff"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#21262d"/>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f2a44" stroke-width="0.6"/>
     </pattern>
-    <path id="e1" d="M 820 110 L 940 160"/>
-    <path id="e2" d="M 940 160 L 1070 100"/>
-    <path id="e3" d="M 940 160 L 1050 230"/>
-    <path id="e4" d="M 820 220 L 940 160"/>
+    <filter id="blur"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <path id="orbit" d="M 850,210 a 140,48 0 1,0 280,0 a 140,48 0 1,0 -280,0"/>
   </defs>
 
   <style>
-    .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .a { }
+    .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .f1 { opacity: 0; animation: up .9s ease-out .2s forwards; }
+    .f2 { opacity: 0; animation: up .9s ease-out .6s forwards; }
+    .f3 { opacity: 0; animation: up .9s ease-out 1.0s forwards; }
+    .f4 { opacity: 0; animation: up .9s ease-out 1.4s forwards; }
+    .f5 { opacity: 0; animation: up .9s ease-out 1.8s forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 990px 210px; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%,50% { opacity: 1; } 50.01%,100% { opacity: 0; } }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.15); opacity: 1; } }
   </style>
 
-  <rect width="1200" height="320" rx="12" fill="#0d1117"/>
-  <rect width="1200" height="320" rx="12" fill="url(#dots)"/>
-  <rect width="1200" height="320" rx="12" fill="url(#glow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="12" fill="none" stroke="#21262d"/>
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="990" cy="210" r="230" fill="url(#glow)"/>
 
-  <g class="a" style="animation-delay:.1s">
-    <text x="72" y="92" class="mono" font-size="14" letter-spacing="3" fill="#58a6ff">SOFTWARE ENGINEER</text>
-  </g>
-  <g class="a" style="animation-delay:.3s">
-    <text x="68" y="160" class="sans" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">Gustavo Barbosa</text>
-  </g>
-  <g class="a" style="animation-delay:.5s">
-    <rect x="72" y="184" width="220" height="2" fill="url(#rule)"/>
-    <text x="72" y="224" class="sans" font-size="20" fill="#8b949e">Distributed systems, cloud infrastructure, machine learning</text>
-    <text x="72" y="252" class="sans" font-size="20" fill="#8b949e">and product engineering, end to end.</text>
-  </g>
-  <g class="a" style="animation-delay:.7s">
-    <text x="72" y="290" class="mono" font-size="13" fill="#6e7681">Rio Grande do Sul, Brazil</text>
-  </g>
-
-  <g class="a" style="animation-delay:.6s">
-    <g stroke="#30363d" stroke-width="1.2" fill="none">
-      <use href="#e1"/><use href="#e2"/><use href="#e3"/><use href="#e4"/>
+  <!-- Atom -->
+  <g opacity="0.95">
+    <g fill="none" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.4">
+      <use href="#orbit"/>
+      <use href="#orbit" transform="rotate(60 990 210)"/>
+      <use href="#orbit" transform="rotate(120 990 210)"/>
     </g>
-    <g fill="#0d1117" stroke="#58a6ff" stroke-width="1.5">
-      <circle cx="820" cy="110" r="6"/>
-      <circle cx="820" cy="220" r="6"/>
-      <circle cx="1070" cy="100" r="6"/>
-      <circle cx="1050" cy="230" r="6"/>
+    <circle class="pulse" cx="990" cy="210" r="34" fill="url(#nucleus)"/>
+    <circle cx="990" cy="210" r="9" fill="#ffffff"/>
+
+    <g>
+      <circle r="7" fill="#58a6ff" filter="url(#blur)"/><circle r="4" fill="#e6f1ff"/>
+      <animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
     </g>
-    <circle cx="940" cy="160" r="11" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
-    <circle cx="940" cy="160" r="4" fill="#58a6ff"/>
+    <g transform="rotate(60 990 210)">
+      <g>
+        <circle r="7" fill="#a371f7" filter="url(#blur)"/><circle r="4" fill="#f0e6ff"/>
+        <animateMotion dur="4.1s" repeatCount="indefinite" begin="-1s"><mpath href="#orbit"/></animateMotion>
+      </g>
+    </g>
+    <g transform="rotate(120 990 210)">
+      <g>
+        <circle r="7" fill="#f778ba" filter="url(#blur)"/><circle r="4" fill="#ffe6f3"/>
+        <animateMotion dur="3.6s" repeatCount="indefinite" begin="-2s"><mpath href="#orbit"/></animateMotion>
+      </g>
+    </g>
+  </g>
 
-    <circle r="2.5" fill="#79c0ff"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
-    <circle r="2.5" fill="#79c0ff"><animateMotion dur="3.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle>
-    <circle r="2.5" fill="#79c0ff"><animateMotion dur="3.1s" begin="-0.6s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
-    <circle r="2.5" fill="#79c0ff"><animateMotion dur="3.7s" begin="-2s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+  <!-- Floating code glyphs -->
+  <g class="mono" font-size="15" fill="#3b4a6b">
+    <text x="820" y="70">λx.f(x)</text>
+    <text x="1110" y="95">O(1)</text>
+    <text x="1090" y="360">∀n ∈ ℕ</text>
+    <text x="800" y="370">{ }</text>
+    <text x="1135" y="230">∑</text>
+  </g>
 
-    <g class="mono" font-size="11" fill="#6e7681">
-      <text x="800" y="94">client</text>
-      <text x="800" y="246">client</text>
-      <text x="955" y="190">gateway</text>
-      <text x="1082" y="104">service</text>
-      <text x="1062" y="234">store</text>
+  <!-- Text block -->
+  <g class="f1">
+    <text x="70" y="105" class="mono" font-size="18" fill="#3fb950">~/gustavobarbosa-dev<tspan fill="#8b949e"> $ </tspan><tspan fill="#e6edf3">whoami</tspan><tspan class="cursor" fill="#58a6ff"> ▋</tspan></text>
+  </g>
+  <g class="f2">
+    <text x="66" y="185" class="sans" font-size="72" font-weight="800" fill="url(#title)" letter-spacing="-1.5">Gustavo Barbosa</text>
+  </g>
+  <g class="f3">
+    <text x="70" y="235" class="sans" font-size="28" font-weight="600" fill="url(#accent)">Software Engineer · Systems Architect</text>
+  </g>
+  <g class="f4">
+    <rect x="70" y="262" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="305" class="mono" font-size="17" fill="#8b949e">systems · backend · cloud · machine learning · frontend</text>
+  </g>
+  <g class="f5 mono" font-size="14">
+    <g transform="translate(70,330)">
+      <rect width="118" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="59" y="20" text-anchor="middle" fill="#58a6ff">Architecture</text>
+    </g>
+    <g transform="translate(198,330)">
+      <rect width="80" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="40" y="20" text-anchor="middle" fill="#a371f7">AI / ML</text>
+    </g>
+    <g transform="translate(288,330)">
+      <rect width="98" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="49" y="20" text-anchor="middle" fill="#f778ba">Full-Stack</text>
+    </g>
+    <g transform="translate(396,330)">
+      <rect width="72" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="36" y="20" text-anchor="middle" fill="#3fb950">Cloud</text>
+    </g>
+    <g transform="translate(478,330)">
+      <rect width="62" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="31" y="20" text-anchor="middle" fill="#d29922">Data</text>
+    </g>
+    <g transform="translate(550,330)">
+      <rect width="72" height="30" rx="15" fill="#161b22" stroke="#30363d"/><text x="36" y="20" text-anchor="middle" fill="#ff7b72">Games</text>
     </g>
   </g>
 </svg>
